@@ -1,0 +1,27 @@
+PRODUCT CATALOG - TechSupport Solutions
+
+LAPTOPS:
+- Laptop Pro X: High performance laptop, Intel i7, 16GB RAM, 512GB SSD. Price: Rs.89,999. Warranty: 2 years.
+- Laptop Air Z: Lightweight ultrabook, Intel i5, 8GB RAM, 256GB SSD. Price: Rs.54,999. Warranty: 1 year.
+
+ACCESSORIES:
+- Wireless Mouse: Ergonomic design, 2.4GHz, 1 year battery life. Price: Rs.1,999.
+- Mechanical Keyboard: RGB backlit, tactile switches, USB-C. Price: Rs.5,999.
+- USB Hub 7-port: USB 3.0, plug and play. Price: Rs.3,499.
+- Webcam HD 1080p: Built-in microphone, wide angle lens. Price: Rs.4,999.
+
+MONITORS:
+- Monitor 4K 27inch: IPS panel, HDR400, USB-C connectivity. Price: Rs.27,999. Warranty: 3 years.
+- Monitor FHD 24inch: Full HD IPS, 75Hz refresh rate. Price: Rs.12,999. Warranty: 2 years.
+
+SHIPPING POLICY:
+- Free shipping on orders above Rs.5000 for all customers.
+- Premium plan customers get free shipping on all orders.
+- Standard delivery: 3-5 business days.
+- Express delivery: 1-2 business days (additional Rs.299).
+
+RETURN POLICY:
+- 30 day return window for all products.
+- Product must be in original packaging.
+- Free return pickup for Premium customers.
+- Standard customers pay Rs.199 return shipping fee.

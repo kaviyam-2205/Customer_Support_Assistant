@@ -1,0 +1,31 @@
+COMPANY FAQ - TechSupport Solutions
+
+Q: What are your support hours?
+A: Our support team is available 24/7 for Premium plan customers. Basic and Standard plan customers can reach us Monday to Friday, 9 AM to 6 PM IST.
+
+Q: How do I return a product?
+A: You can initiate a return within 30 days of delivery. Log in to your account, go to Orders, select the item and click Return. Refunds are processed within 5-7 business days.
+
+Q: What payment methods do you accept?
+A: We accept Credit Cards, Debit Cards, UPI, Net Banking, and EMI options for orders above Rs.3000.
+
+Q: How do I track my order?
+A: Log in to your account and go to the Orders section. You will find real-time tracking information for all your orders.
+
+Q: What is your warranty policy?
+A: All products come with a minimum 1-year manufacturer warranty. Premium plan customers get an additional 1-year extended warranty at no extra cost.
+
+Q: How do I upgrade my plan?
+A: Log in to your account, go to Settings, click on Plan & Billing, and choose Upgrade. Changes take effect immediately.
+
+Q: What is the Premium plan?
+A: Premium plan includes 24/7 support, extended warranty, free shipping on all orders, and priority ticket resolution within 4 hours.
+
+Q: How do I cancel my subscription?
+A: You can cancel anytime from Settings > Plan & Billing > Cancel Subscription. You will continue to have access until the end of your billing period.
+
+Q: My order was cancelled. When will I get my refund?
+A: Refunds for cancelled orders are processed within 3-5 business days to your original payment method.
+
+Q: How do I contact support?
+A: You can reach us via live chat on our website, email at support@techsupport.com, or call us at 1800-123-4567.
